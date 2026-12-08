@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <!-- Makes the page work properly on phones and tablets -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>My Portfolio</title>
+
+    <!-- Link to Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Jost:ital,wght@0,100..900;1,100..900&family=Mansalva&display=swap" rel="stylesheet">
+    <!-- Connects the HTML file to the CSS file -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Connects the HTML file to the JavaScript file -->
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <div class="tape-assets" aria-hidden="true">
+      <img class="tape_1" src="tape_1.png" alt="">
+      <img class="tape_2" src="tape_2.png" alt="">
+      <img class="tape_3" src="tape_5.png" alt="">
+      <img class="tape_4" src="tape_3.png" alt="">
+    </div>
+    <nav>	
+        <div class="logo"><a href="index.html"><img src="logo_W.png"/></a></div>
+        <ul class="navigation">
+                    <li>
+                    <a href="index.html">Home</a>
+                    </li>
+                    <li class="dropdown">
+                    <a href="portfolio.html" class="dropdown-btn" id="dropdownButton">Portfolio</a>
+                    <div class="dropdown-content" id="dropdownContent">
+                        <a href="portfolio.html?filter=graphic-design">Graphic Design</a>
+                        <a href="portfolio.html?filter=illustration">Illustration</a>
+                        <a href="portfolio.html?filter=photography">Photography</a>
+                    </div> <!-- End of Dropdown Content-->
+                    </li>
+
+                    <li>
+                    <a href="abtme.html">Artist Bio</a>
+                    </li>
+		</ul>
+        <div class="C-dropdown">
+		   <a href="#" class="C-dropdown-btn" id="C-dropdownButton"><img src="hamburger_2.png"/></a>
+            <div class="C-dropdown-content" id="C-dropdownContent">
+                <a href="index.html">Home</a>
+                <a href="portfolio.html?filter=graphic-design">Graphic Design</a>
+                <a href="portfolio.html?filter=illustration">Illustration</a>
+                <a href="portfolio.html?filter=photography">Photography</a>
+                <a href="abtme.html">Artist Bio</a>
+            </div>  
+        </div> 
+	  </nav>
+	<header class="port_image">
+		<h1>Projects</h1>
+	</header>
+
+    <main>
+      <section class="portfolio-section" id="portfolio">
+        <!-- Filter buttons -->
+        <div class="filter-buttons" aria-label="Filter projects">
+          <button
+            class="filter-button active"
+            type="button"
+            data-filter="all"
+          >
+            All
+          </button>
+
+          <button
+            class="filter-button"
+            type="button"
+            data-filter="graphic-design"
+          >
+            Graphic Design
+          </button>
+
+          <button
+            class="filter-button"
+            type="button"
+            data-filter="illustration"
+          >
+            Illustration
+          </button>
+
+          <button
+            class="filter-button"
+            type="button"
+            data-filter="photography"
+          >
+            Photography
+          </button>
+        </div>
+
+        <!-- JavaScript will place the project cards here -->
+        <div class="project-grid" id="projectGrid"></div>
+
+        <!-- Shown if a filter has no matching projects -->
+        <p class="empty-message" id="emptyMessage" hidden>
+          There are no projects in this category yet.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+		<div class="f-container">
+			<div class="f-item">
+				<h4>you are loved </h4>
+                <div class="Fnav">
+                    <p>
+                    <a href="index.html"><img src="logo_W.png"/></a>
+                    <div class="links">
+                    /
+                    <a href="portfolio.html?filter=graphic-design">graphic design</a> /
+                    <a href="portfolio.html?filter=illustration">illustration</a> /
+                    <a href="portfolio.html?filter=photography">photography</a> /
+                    <a href="abtme.html">about</a>
+                    </div>
+                    </p>
+                </div>
+                <div class="Fnav_V2">
+                    <div class="link">
+                        <a href="index.html"><img src="logo_W.png"/></a>
+                    </div>
+                    <div class="link">
+                        <a href="portfolio.html?filter=graphic-design">graphic design</a>
+                    </div>
+                    <div class="link">
+                        <a href="portfolio.html?filter=illustration">illustration</a>
+                    </div>
+                    <div class="link">
+                        <a href="portfolio.html?filter=photography">photography</a>
+                    </div>
+                    <div class="link">
+                        <a href="abtme.html">about</a>
+                    </div>
+                </div> <!-- End of Fnav_V2 -->
+                    
+			</div>
+			<div class="f-item contact">
+				<h5>like my work? let's get in touch!</h5>
+				<a href=tel:+12244751581>224.475.1581</a><br>
+				<a href="mailto:studentckim@gmail.com">studentckim@gmail.com</a>
+			</div>
+		</div> <!-- End of Footer Container -->
+	</footer>
+	<!-- Mobile navigation -->
+	<script src="function.js"></script>
+
+    <!--
+      The enlarged carousel.
+
+      The dialog is hidden until JavaScript opens it.
+    -->
+    <dialog class="gallery-modal" id="galleryModal">
+      <div class="modal-content">
+        <button
+          class="close-button"
+          id="closeButton"
+          type="button"
+          aria-label="Close gallery"
+        >
+          &times;
+        </button>
+
+        <div class="carousel">
+          <button
+            class="carousel-button previous-button"
+            id="previousButton"
+            type="button"
+            aria-label="View previous image"
+          >
+            &#8249;
+          </button>
+
+          <img
+            class="carousel-image"
+            id="carouselImage"
+            src=""
+            alt=""
+          />
+
+          <button
+            class="carousel-button next-button"
+            id="nextButton"
+            type="button"
+            aria-label="View next image"
+          >
+            &#8250;
+          </button>
+        </div>
+
+        <div class="image-description">
+          <div>
+            <h2 id="modalProjectName"></h2>
+            <p id="carouselDescription"></p>
+          </div>
+
+          <p class="image-number" id="imageNumber"></p>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,596 @@
+@charset "UTF-8";
+/* UTF-8 is a character encoding standard used for representing text in electronic communication, primarily on the web */
+
+/* Universal Style */
+
+body h1, h2, h3, h4, h5, h6{
+    font-family: 'Mansalva', cursive;
+    font-size:2em;
+}
+body{
+    position:relative;
+    background-image: url('graph_paper.png');
+    background-size:contain;
+    margin:0px;
+}
+
+.tape-assets{
+  position:absolute;
+  inset:0;
+  z-index:20;
+  pointer-events:none;
+}
+.tape-assets img{
+  position:absolute;
+  display:block;
+  height:auto;
+}
+.tape_1{
+  top: -20px;
+  left:50%;
+  width:min(180px, 32vw);
+  transform:translateX(-50%) scale(1.2) rotate(-5deg);
+}
+.tape_2{
+  top:50%;
+  right:-10px;
+  width:120px;
+  transform:translateY(-50%) scale(2) rotate(90deg);
+}
+.tape_3{
+  top:50%;
+  left:-10px;
+  width:120px;
+  transform:translateY(-50%) scale(1.5)rotate(90deg);
+}
+.tape_4{
+  bottom:-30px;
+  left:50%;
+  width:min(180px, 32vw);
+  transform:translateX(-50%) rotate(5deg);
+}
+
+body p{
+  font-family: 'Jost', sans-serif;
+  font-size:1.3em;
+}
+/* Nav Bar */
+nav{
+    background-color:#5D3C14;
+    color:#FEF8E4;
+    margin:50px 50px 0 50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+ul{
+  display:flex;
+  flex-direction:row;
+  justify-content:flex-end;
+  margin: 0px;
+}
+nav img{
+    width:70px;
+    height:auto;
+    margin-left:0px;
+}
+.logo{
+  margin-right: auto;
+  margin-left:20px;
+
+}
+ul li{
+  font-family:"IM Fell English", serif;
+  display:inline-block;
+  position:relative;
+}
+ul li a{
+  display: flex;
+  padding: 20px 30px;
+  color:#FEF8E4;
+  text-decoration:none;
+  font-size:1.2em;
+  
+}
+ul li:hover{
+  background:#485731;
+}
+.logo:hover{
+  background:#5D3C14;
+}
+
+/* Dropdown container */
+.dropdown {
+    position: relative;
+}
+
+/* Button style for the dropdown */
+.dropdown-btn {
+    color: #FEF8E4;
+    text-decoration: none;
+    display: block;
+}
+
+/* Styling for the hidden dropdown content */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #243010;
+    width: 100%;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    text-align:center;
+    font-size:0.9em;
+}
+
+/* Style for the links inside the dropdown */
+.dropdown-content a {
+    color: #FEF8E4;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+/* Change color on hover for dropdown links */
+.dropdown-content a:hover {
+    background-color: #E7FCA3;
+    color:#243010;
+}
+
+/* Show dropdown content on hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Click Dropdown */
+.C-dropdown{
+  display:none;
+}
+
+
+/* Header */
+header{
+    background-color:#FEF8E4;
+    color:#243010;
+    text-align:center;
+    padding:200px;
+    margin:0px 50px;
+}
+.whiteboard{
+  position:relative;
+  overflow:hidden;
+  box-sizing:border-box;
+  border-radius:8px;
+  background-color:#FEF8E4;
+
+}
+.whiteboard-canvas{
+  position:absolute;
+  inset:0;
+  display:block;
+  width:100%;
+  height:100%;
+  cursor:crosshair;
+  touch-action:none;
+}
+.whiteboard h1{
+  position:relative;
+  z-index:1;
+  pointer-events:none;
+  user-select:none;
+}
+
+/* Main */
+.intro{
+    background-color:#485731;
+    color:#FEF8E4;
+    text-align:center;
+    padding:20px 30px 60px;
+    margin:0px 50px;
+}
+.intro p{
+  max-width:850px;
+  text-align:center;
+  margin:0 auto;
+}
+
+/* Portfolio */
+.portfolio{
+  background-color:#E7FCA3;
+    color:#243010;
+    text-align:center;
+    padding:20px 90px 30px;
+    margin:0px 50px;
+}
+.pf-grid{
+  display:grid;
+  grid-template-columns:repeat(3, minmax(0, 1fr));
+  gap:50px;
+  padding:100px 0px 0px;
+}
+.pf-item{
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+.pf-item a{
+  display:block;
+  width:100%;
+  aspect-ratio:4 / 5;
+  overflow:hidden;
+}
+.pf-item img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.pf-item h3{
+  margin:10px 0 0;
+}
+.pf-item img:hover{
+  transform: scale(1.01);
+  transition: transform 0.1s ease-out;
+}
+.all{
+  margin:0px 0px 0px;
+  padding:0px 0px 0px;
+}
+.all h5{
+  margin:0;
+}
+.all a{
+  color:#485731;
+  font-size:0.8em;
+}
+.all a:hover{
+  color:#5D3C14;
+}
+
+/* Footer */
+.Fnav_V2{
+  display:none;
+}
+footer{
+  font-family:"IM Fell English", serif;
+    background-color:#243010;
+    color:#FEF8E4;
+    padding:20px 90px 70px;
+    margin:0px 50px 50px;
+}
+.f-container{
+  display:flex;
+  flex-direction: row;
+  align-items:flex-start;
+  gap:30px;
+  padding:0px 30px;
+  
+}
+.f-item {
+  max-height:400px;
+  width:auto;
+}
+.f-item img{
+  width:70px;
+  height:auto;
+}
+.Fnav{
+  display: flex;
+  flex-direction: row;
+  align-items:center;
+  justify-content:center;
+}
+.Fnav a img{
+  padding-right:10px;
+}
+
+.f-item p{
+  font-size:0.9em;
+}
+.f-item a{
+  text-decoration: none;
+  color:#E7FCA3;
+  font-size:1.2em;
+}
+.f-item a:hover{
+  color:#FEF8E4;
+}
+.contact{
+  margin-left:auto;
+  text-align:right;
+}
+.contact h5{
+  margin-bottom:10px;
+}
+
+/* About Me Page Styles */
+.name{
+  background-color:#FEF8E4;
+  color:#243010;
+  text-align:center;
+  padding:70px;
+  margin:0px 50px;
+}
+.CP{
+  background-color:#E7FCA3;
+    color:#243010;
+    text-align:center;
+    padding:20px 90px 50px;
+    margin:0px 50px;
+}
+.CP p{
+  max-width:850px;
+  text-align:left;
+  margin:0 auto;
+}
+ol li{
+  font-family:"Jost", sans-serif;
+}
+.EXP{
+  background-color:#485731;
+    color:#FEF8E4;
+    padding:40px 90px 30px;
+    margin:0px 50px;
+}
+.EXP ul{
+  display:list-item;
+  line-height:1.5;
+}
+.EXP li{
+  list-style-type: circle;
+  text-align:left;
+  font-size:1.2em;
+  margin-bottom:20px;
+}
+.EXP ul li{
+  list-style: disc;
+}
+
+.EXP-container{
+  display:flex;
+  flex-direction: row;
+  gap:75px;
+  padding:0px 30px;
+}
+.EXP-item img{
+  max-height:400px;
+  width:auto;
+  border-radius:30px;
+}
+.EXP a{
+  color:#E7FCA3;
+  font-size:0.8em;
+  text-align:center;
+}
+.EXP a:hover{
+  color:#FEF8E4;
+}
+
+/* Responsive Layout */
+@media(max-width:1000px){
+  body h1, h2, h3, h4, h5, h6{
+    font-size:1.5em;
+  }
+  body p{
+    font-size:1.1em;
+  }
+  /* Navigation Bar */
+  .navigation {
+    display: none; /* Hides desktop nav links */
+  }
+  nav {
+    padding:10px 10px 0px;
+    justify-content: space-between; /* Pushes logo left, hamburger right */
+  }
+  .C-dropdown {
+    display: block; /* Shows the hamburger container */
+    margin-right: 20px;
+  }
+  .C-dropdown-content {
+    display: none; /* Hidden by default, JS toggles this */
+    position: absolute;
+    background-color: #243010;
+    min-width: 250px;
+    right:0;
+    margin:0px 50px;
+    top: 84px; /* Adjust this slightly if it overlaps your header */
+    z-index: 10; /* Ensures it drops down OVER other content */
+    text-align: center;
+    font-size: 1.1em;
+  }
+  .C-dropdown-content a {
+    color: #FEF8E4;
+    padding: 15px 16px;
+    text-decoration: none;
+    display: block;
+    border-bottom: 1px solid #485731; /* Optional: adds lines between links */
+  }
+  .C-dropdown-content a:hover {
+      background-color:none;
+  }
+
+  /* Footer */
+  .f-item a:hover{
+  color:#E7FCA3;
+  }
+  .f-container{
+  display:flex;
+  flex-direction: column;
+  padding:0px 30px 0px;
+  align-items:center;
+  gap:0px;
+}
+.contact{
+  margin-right:auto;
+  text-align:center;
+}
+.f-item h4{
+  text-align:center;
+  padding-bottom:0px;
+  margin-bottom:0px;
+}
+.contact h5{
+  margin-top:10px;
+}
+.contact p{
+  font-size:1em;
+}
+.Fnav{
+    display:none;
+    margin:0px;
+    padding:0px;
+  }
+  .Fnav_V2{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+    padding-top:20px;
+  }
+
+/* HOME */
+header{
+  padding:100px 50px 100px;
+}
+.intro h2{
+  font-size:1.2em;
+}
+
+.pf-grid{
+  display:flex;
+  flex-direction: column;
+  gap:30px;
+  align-items:center;
+  padding-top:30px;
+}
+.pf-item{
+  width:min(100%, 400px);
+}
+.pf-item a{
+  width:100%;
+  height:auto;
+  aspect-ratio:4 / 5;
+}
+.pf-item img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  padding-bottom:0;
+}
+.pf-item img:hover{
+  transform:none;
+}
+
+/* About Me */
+.EXP a:hover{
+  color:#E7FCA3;
+}
+.name h1{
+  font-size:1.6em;
+}
+.CP h2{
+  font-size:1.6em;
+}
+  .EXP-container{
+    display:flex;
+    height:100%;
+    flex-direction: column-reverse;
+    align-items:center;
+    align-content:center;
+    gap:0px;
+    text-align:center;
+  }
+  .EXP-item img{
+    max-width:80%;
+    height:auto;
+
+  }
+}
+@media(max-width:600px){
+  .tape_1{
+    top:-15px;
+    left:50%;
+  width:min(180px, 32vw);
+  transform:translateX(-50%) scale(0.9) rotate(-5deg);
+  }
+  .tape_2{
+    right:-45px;
+    transform: scale(1.5) rotate(90deg);
+  }
+  .tape_3{
+    left:-45px;
+    transform: scale(1.25) rotate(90deg);
+  }
+  .tape_4{
+    bottom:-30px;
+    transform:translateX(-50%) rotate(5deg) scale(0.8);
+  }
+  .intro, .portfolio, footer, .EXP {
+    margin: 0px 15px 0px 15px; 
+    padding: 20px 15px 50px;
+  }
+
+  .CP, .name, .intro{
+    margin: 0px 15px 0px 15px; 
+  }
+  .CP, .intro{
+    padding:20px 50px 50px;
+  }
+  .intro p{
+    text-align:left;
+  }
+  nav{
+    margin:15px 15px 0px 15px;
+  }
+  footer{
+    margin-bottom:15px;
+  }
+
+  /* Adjust headers so they aren't massive on small screens */
+  header {
+    margin: 0px 15px;
+    padding: 60px 15px;
+  }
+  .C-dropdown-content {
+    right:10;
+    margin:0px 15px;
+    top: 84px; /* Adjust this slightly if it overlaps your header */
+    z-index: 10; /* Ensures it drops down OVER other content */
+    text-align: center;
+    font-size: 1.1em;
+  }
+  
+  /* Footer */
+  .f-container{
+    justify-content: center;
+    align-items:center;
+  }
+  .Fnav{
+    display:none;
+    margin:0px;
+    padding:0px;
+  }
+  .Fnav_V2{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+    padding-top:20px;
+  }
+  .contact{
+    margin-top:20px;
+    margin-left:0px;
+    margin-right:0px;
+  }
+
+button,
+a {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #e6eca3;
+  outline-offset: 3px;
+}
+}

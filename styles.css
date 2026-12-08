@@ -1,0 +1,748 @@
+@charset "UTF-8";
+/* UTF-8 is a character encoding standard used for representing text in electronic communication, primarily on the web */
+
+/* Universal Style */
+
+body h1, h4 {
+    font-family: 'Mansalva', cursive;
+    font-size:2em;
+}
+body h2, h3, h5, h6{
+    font-size:1.5em;
+}
+body{
+    position:relative;
+    background-image: url('graph_paper.png');
+    background-size:contain;
+    margin:0px;
+}
+
+.tape-assets{
+  position:absolute;
+  inset:0;
+  z-index:20;
+  pointer-events:none;
+}
+.tape-assets img{
+  position:absolute;
+  display:block;
+  height:auto;
+}
+.tape_1{
+  top: -20px;
+  left:50%;
+  width:min(180px, 32vw);
+  transform:translateX(-50%) scale(1.2) rotate(-5deg);
+}
+.tape_2{
+  top:50%;
+  right:-10px;
+  width:120px;
+  transform:translateY(-50%) scale(2) rotate(90deg);
+}
+.tape_3{
+  top:50%;
+  left:-10px;
+  width:120px;
+  transform:translateY(-50%) scale(1.5)rotate(90deg);
+}
+.tape_4{
+  bottom:-30px;
+  left:50%;
+  width:min(180px, 32vw);
+  transform:translateX(-50%) rotate(5deg);
+}
+
+body p{
+  font-family: 'Jost', sans-serif;
+  font-size:1.1em;
+}
+/* Nav Bar */
+nav{
+    background-color:#5D3C14;
+    color:#FEF8E4;
+    margin:50px 50px 0 50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+ul{
+  display:flex;
+  flex-direction:row;
+  justify-content:flex-end;
+  margin: 0px;
+}
+nav img{
+    width:70px;
+    height:auto;
+    margin-left:0px;
+}
+.logo{
+  margin-right: auto;
+  margin-left:20px;
+
+}
+ul li{
+  font-family:"IM Fell English", serif;
+  display:inline-block;
+  position:relative;
+}
+ul li a{
+  display: flex;
+  padding: 20px 30px;
+  color:#FEF8E4;
+  text-decoration:none;
+  font-size:1.2em;
+  
+}
+ul li:hover{
+  background:#485731;
+}
+.logo:hover{
+  background:#5D3C14;
+}
+
+/* Dropdown container */
+.dropdown {
+    position: relative;
+}
+
+/* Button style for the dropdown */
+.dropdown-btn {
+    color: #FEF8E4;
+    text-decoration: none;
+    display: block;
+}
+
+/* Styling for the hidden dropdown content */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #243010;
+    width: 100%;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    text-align:center;
+    font-size:0.9em;
+}
+
+/* Style for the links inside the dropdown */
+.dropdown-content a {
+    color: #FEF8E4;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+/* Change color on hover for dropdown links */
+.dropdown-content a:hover {
+    background-color: #E7FCA3;
+    color:#243010;
+}
+
+/* Show dropdown content on hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Click Dropdown */
+.C-dropdown{
+  display:none;
+}
+
+
+/* Header */
+.port_image{
+  background-image:url(portfolio/IL/IL-04.jpg);
+  background-size:cover;
+  background-position:center;
+}
+header{
+    color:#243010;
+    text-align:center;
+    padding:200px;
+    margin:0px 50px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+header h1{
+  background-image: url('graph_paper.png');
+  background-size: cover;
+  background-position:center;
+  width:220px;
+  aspect-ratio:2 / 1;
+  box-sizing:border-box;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:30px;
+  margin:0;
+  border-radius: 30px;
+}
+
+/* ----------------------------------
+   Portfolio title
+---------------------------------- */
+
+.portfolio-heading {
+  display: grid;
+  min-height: 200px;
+  place-items: center;
+  border-bottom: 2px solid #263017;
+  background:
+    linear-gradient(
+      to top right,
+      transparent 49.8%,
+      #263017 50%,
+      transparent 50.2%
+    ),
+    linear-gradient(
+      to bottom right,
+      transparent 49.8%,
+      #263017 50%,
+      transparent 50.2%
+    ),
+    white;
+}
+
+.portfolio-heading h1 {
+  margin: 0;
+  padding: 14px 24px;
+  background-color: white;
+  font-family: "Mansalva", cursive;
+  font-size: clamp(48px, 8vw, 80px);
+  font-weight: normal;
+}
+
+/* ----------------------------------
+   Filters and project grid
+---------------------------------- */
+
+.portfolio-section {
+  min-height: 700px;
+  padding: 48px;
+  margin:0px 50px 0 50px;
+  background-color: #e6eca3;
+}
+
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  max-width: 1200px;
+  margin: 0px auto 40px;
+}
+
+.filter-button {
+  border: 0;
+  border-radius: 8px;
+  padding: 13px 20px;
+  background-color: #5d3d17;
+  color: #fef7e5;
+  cursor: pointer;
+  font-size: 16px;
+  transition:
+    background-color 150ms ease,
+    transform 150ms ease;
+}
+
+.filter-button:hover {
+  transform: translateY(-2px);
+}
+
+.filter-button.active {
+  background-color: #485831;
+}
+
+.project-grid {
+  display: grid;
+  max-width: 1200px;
+  margin: 0 auto;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 44px;
+}
+
+.project-card {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #485831;
+  cursor: pointer;
+  text-align: center;
+}
+
+.project-image-wrapper {
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 10px;
+  background-color: white;
+}
+
+.project-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition:
+    transform 180ms ease,
+    filter 180ms ease;
+}
+
+.project-card:hover img {
+  filter: brightness(0.95);
+  transform: scale(1.025);
+}
+
+.project-card h2 {
+  margin: 14px 0 0;
+  font-family: "Mansalva", cursive;
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: normal;
+}
+
+.project-tags {
+  margin: 0px 0 0;
+  font-size: 14px;
+  opacity: 0.75;
+}
+
+.empty-message {
+  margin: 60px auto;
+  text-align: center;
+}
+
+/* Footer */
+.Fnav_V2{
+  display:none;
+}
+footer{
+    background-color:#243010;
+    color:#FEF8E4;
+    padding:20px 90px 70px;
+    margin:0px 50px 50px;
+}
+.f-container{
+  display:flex;
+  flex-direction: row;
+  align-items:flex-start;
+  gap:30px;
+  padding:0px 30px;
+  
+}
+.f-item {
+  max-height:400px;
+  width:auto;
+}
+.f-item img{
+  width:70px;
+  height:auto;
+}
+.Fnav{
+  display: flex;
+  flex-direction: row;
+  align-items:center;
+  justify-content:center;
+}
+.Fnav a img{
+  padding-right:10px;
+}
+
+.f-item p{
+  font-size:0.9em;
+}
+.f-item a{
+  font-family:"IM Fell English", serif;
+  color:#E7FCA3;
+  font-size:1.2em;
+  text-decoration: none;
+}
+.f-item a:hover{
+  color:#FEF8E4;
+}
+.contact{
+  margin-left:auto;
+  text-align:right;
+}
+.contact h5{
+  font-family:"Mansalva", cursive;
+  margin-bottom:10px;
+}
+
+.work_image {
+  background-image:url(portfolio/IL/IL-04.jpg);
+  background-size:cover;
+  background-position:center;
+  height:auto;
+  width:auto;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.work_image h1{
+  font-size:2em;
+  color:#243010;
+  background-image:url(graph_paper.png);
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  padding:20px 40px;
+  border-radius:30px;
+}
+
+/* ----------------------------------
+   Enlarged gallery
+---------------------------------- */
+
+.gallery-modal {
+  box-sizing: border-box;
+  width: 100vw;
+  max-width: none;
+  height: 100vh;
+  max-height: none;
+  border: 0;
+  padding: 16px 40px;
+  background: transparent;
+  overflow: auto;
+}
+
+.gallery-modal::backdrop {
+  background-color: rgb(38 48 23 / 70%);
+  backdrop-filter: blur(3px);
+}
+
+.modal-content {
+  position: relative;
+  width: min(850px, 82vw);
+  margin: auto;
+}
+
+.close-button {
+  position: fixed;
+  z-index: 5;
+  top: 20px;
+  right: 24px;
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background-color: #fef7e5;
+  color: #263017;
+  cursor: pointer;
+  font-size: 36px;
+  line-height: 1;
+}
+
+.carousel {
+  position: relative;
+  width: min(100%, 52.8vh);
+  aspect-ratio: 4 / 5;
+  margin: 16px auto 0;
+}
+
+.carousel.landscape {
+  width: min(100%, 82.5vh);
+  aspect-ratio: 5 / 4;
+}
+
+.carousel-image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.carousel-button {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  display: grid;
+  width: 76px;
+  height: 76px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background-color: #fef7e5;
+  color: #263017;
+  cursor: pointer;
+  font-family: "IM Fell English", serif;
+  font-size: 64px;
+  line-height: 1;
+  transform: translateY(-50%);
+}
+
+.previous-button {
+  left: -100px;
+}
+
+.next-button {
+  right: -100px;
+}
+
+.image-description {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 30px;
+  margin: 24px -7% 0;
+  border-radius: 24px;
+  padding: 34px 40px;
+  background-color: rgb(93 61 23 / 92%);
+  color: #fef7e5;
+}
+
+.image-description h2 {
+  margin: 0 0 10px;
+  font-family: "Mansalva", cursive;
+  font-weight: normal;
+}
+
+.image-description p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.image-description a {
+  color: #e6eca3;
+}
+
+.image-description a:hover {
+  color: #fef7e5;
+}
+
+.image-number {
+  flex-shrink: 0;
+  color: #e6eca3;
+}
+
+/* ----------------------------------
+   Tablet layout
+---------------------------------- */
+
+@media (max-width: 1000px) {
+   /* Navigation Bar */
+  .navigation {
+    display: none; /* Hides desktop nav links */
+  }
+  nav {
+    padding:10px 10px 0px;
+    justify-content: space-between; /* Pushes logo left, hamburger right */
+  }
+  .C-dropdown {
+    display: block; /* Shows the hamburger container */
+    margin-right: 20px;
+  }
+  .C-dropdown-content {
+    display: none; /* Hidden by default, JS toggles this */
+    position: absolute;
+    background-color: #243010;
+    min-width: 250px;
+    right:0;
+    margin:0px 50px;
+    top: 84px; /* Adjust this slightly if it overlaps your header */
+    z-index: 10; /* Ensures it drops down OVER other content */
+    text-align: center;
+    font-size: 1.1em;
+  }
+  .C-dropdown-content a {
+    color: #FEF8E4;
+    padding: 15px 16px;
+    text-decoration: none;
+    display: block;
+    border-bottom: 1px solid #485731; /* Optional: adds lines between links */
+  }
+  .C-dropdown-content a:hover {
+      background-color:none;
+  }
+
+  /* Footer */
+  .f-container{
+  display:flex;
+  flex-direction: column;
+  padding:0px 0px 0px;
+  align-items:center;
+  gap:0px;
+}
+.contact{
+  text-align:center;
+  margin: 10px 0px 20px;
+}
+.f-item h4{
+  text-align:center;
+  padding-bottom:0px;
+  margin-bottom:0px;
+}
+.contact h5{
+  margin-top:10px;
+}
+.contact p{
+  font-size:1em;
+}
+.Fnav{
+    display:none;
+    margin:0px;
+    padding:0px;
+  }
+  .Fnav_V2{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+    padding-top:20px;
+  }
+
+
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .carousel-button {
+    width: 60px;
+    height: 60px;
+    font-size: 50px;
+  }
+
+  .previous-button {
+    left: -30px;
+  }
+
+  .next-button {
+    right: -30px;
+  }
+}
+
+/* ----------------------------------
+   Phone layout
+---------------------------------- */
+
+@media (max-width: 600px) {
+  .tape_1{
+    top:-15px;
+    left:50%;
+  width:min(180px, 32vw);
+  transform:translateX(-50%) scale(0.9) rotate(-5deg);
+  }
+  .tape_2{
+    right:-15px;
+    transform: scale(1.5) rotate(90deg);
+  }
+  .tape_3{
+    left:-15px;
+    transform: scale(1.25) rotate(90deg);
+  }
+  .tape_4{
+    bottom:-30px;
+    transform:translateX(-50%) rotate(5deg) scale(0.8);
+  }
+  header{
+    padding:100px 20px;
+  }
+
+  header h1{
+    width:180px;
+  }
+  .Fnav{
+    display:none;
+    margin:0px;
+    padding:0px;
+  }
+  .Fnav_V2{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+    padding-top:20px;
+  }
+  
+
+  .navigation a {
+    padding: 16px 8px;
+    font-size: 16px;
+  }
+
+  .portfolio-heading {
+    min-height: 220px;
+  }
+
+  .portfolio-section {
+    padding: 32px 20px;
+  }
+
+  .filter-buttons {
+    gap: 8px;
+  }
+
+  .filter-button {
+    flex: 1 1 calc(50% - 8px);
+    padding: 11px;
+    font-size: 16px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+    padding:0px 20px;
+  }
+
+  
+
+  .contact-information {
+    align-items: flex-start;
+  }
+
+  .gallery-modal {
+    padding: 64px 12px 16px;
+  }
+
+  .modal-content {
+    width: min(82vw, 420px);
+  }
+
+  .carousel {
+    width: min(100%, 48vh);
+  }
+
+  .carousel.landscape {
+    width: min(100%, 75vh);
+  }
+
+  .image-description {
+    gap: 16px;
+    margin: 18px -8% 0;
+    padding: 24px;
+  }
+
+  .carousel-button {
+    width: 50px;
+    height: 50px;
+    font-size: 42px;
+  }
+
+  .previous-button {
+    left: -24px;
+  }
+
+  .next-button {
+    right: -24px;
+  }
+
+  .image-description {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* Turns off movement for visitors who prefer reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
