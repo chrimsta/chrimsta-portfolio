@@ -318,21 +318,21 @@ const projects = [
     name: "It's a Metaphor?",
     tags: ["illustration"],
 
-    thumbnail: "portfolio/IL/IL-01.png",
+    thumbnail: "portfolio/IL/IL-01.PNG",
 
     images: [
       {
-        src: "portfolio/IL/IL-01.png",
+        src: "portfolio/IL/IL-01.PNG",
         description:
           "These illustrations were created to explore metaphorical concepts and how they can be visually represented. This one is titled, 'Permissions' and explores the idea of freedom regarding permissions.",
       },
       {
-        src: "portfolio/IL/IL-03.png",
+        src: "portfolio/IL/IL-03.PNG",
         description:
           "'Rabbit Hole' - A representation of the experience of going through a rabbit hole.",
       },
       {
-        src: "portfolio/IL/IL-07.png",
+        src: "portfolio/IL/IL-07.PNG",
         description:
           "'Support System' - Another conceptual illustration depicting support systems via balloons.",
       },
