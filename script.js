@@ -71,7 +71,7 @@ const projects = [
           " and feel free to check out this ",
           {
             text: "Figma prototype",
-            href: "https://www.figma.com/proto/Nngr35AtsyMbf5uFkl3mib/GG-Awareness?node-id=2-640&t=9xTd8xeyBm9wWorV-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A1052&show-proto-sidebar=1",
+            href: "https://www.figma.com/proto/Nngr35AtsyMbf5uFkl3mib/GG-Awareness?node-id=2-640&t=9xTd8xeyBm9wWorV-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A1052",
           },
           " to understand how the campaign is intended to be navigated!",
         ],
