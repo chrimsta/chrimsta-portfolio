@@ -21,7 +21,7 @@ const projects = [
 
    /* GG Awareness */
   {
-    name: "GG Awareness Campaign",
+    name: "GG Campaign",
 
     /*
       A project can have one or more tags.
