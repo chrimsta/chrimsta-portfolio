@@ -251,26 +251,26 @@ const projects = [
     name: "Uni Life",
     tags: ["photography"],
 
-    thumbnail: "portfolio/PY/PY-06.png",
+    thumbnail: "portfolio/PY/PY-06.jpg",
 
     images: [
       {
-        src: "portfolio/PY/PY-06.png",
+        src: "portfolio/PY/PY-06.jpg",
         description:
           "A collection of photographs taken during my time at University of Illinois Urbana-Champaign, capturing my student experience.",
       },
       {
-        src: "portfolio/PY/PY-02.png",
+        src: "portfolio/PY/PY-02.jpg",
         description:
           "These photos were taken as part of a personal curation project, aiming to document my community and the campus environment.",
       },
       {
-        src: "portfolio/PY/PY-05.png",
+        src: "portfolio/PY/PY-05.jpg",
         description:
           "These locations were photographed as familiar haunts for most students, such as the Quad of this McDonald's on Green Street.",
       },
       {
-        src: "portfolio/PY/PY-01.png",
+        src: "portfolio/PY/PY-01.jpg",
         description:
           "Others were taken during community events, such as a photography hide and seek event or…",
       },
@@ -287,26 +287,26 @@ const projects = [
     name: "Pop Star(s)",
     tags: ["photography"],
 
-    thumbnail: "portfolio/PY/PY_bw-01.png",
+    thumbnail: "portfolio/PY/PY_bw-01.jpg",
 
     images: [
       {
-        src: "portfolio/PY/PY_bw-01.png",
+        src: "portfolio/PY/PY_bw-01.jpg",
         description:
           "This collection aims to portray members from my community as though they were music stars through a series of candid moments.",
       },
       {
-        src: "portfolio/PY/PY_bw-02.png",
+        src: "portfolio/PY/PY_bw-02.jpg",
         description:
           "These images were taken during a jam session as people hopped on and off stage.",
       },
       {
-        src: "portfolio/PY/PY_bw-03.png",
+        src: "portfolio/PY/PY_bw-03.jpg",
         description:
           "The darkness of the room paired with the stage lighting set the scene, allowing for dramatic shadows.",
       },
       {
-        src: "portfolio/PY/PY_bw-04.png",
+        src: "portfolio/PY/PY_bw-04.jpg",
         description:
           "In these images, I aimed to capture the energy of the performers and the intimacy of the moment, to create a sense of connection between the subject and the viewer.",
       },
