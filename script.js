@@ -34,34 +34,34 @@ const projects = [
     tags: ["graphic-design", "illustration"],
 
     // CHANGE this filename to your thumbnail:
-    thumbnail: "portfolio/GD/GG/GG-01.png",
+    thumbnail: "portfolio/GD/GG/GG-01.jpg",
 
     images: [
       {
         // CHANGE this filename:
-        src: "portfolio/GD/GG/GG-01.png",
+        src: "portfolio/GD/GG/GG-01.jpg",
 
         // CHANGE this description:
         description:
           "The GG Awareness Campaign was a prospective branding project that tackles sexism in video game spaces. Although women make up almost half of the gaming population, most female gamers report experiencing gender discrimination within the community.",
       },
       {
-        src: "portfolio/GD/GG/GG-02.png",
+        src: "portfolio/GD/GG/GG-02.jpg",
         description:
           "Our mission is to spread awareness, but more importantly, to start conversations surrounding these gendered issues. GG’s hope is that through these conversations, “gaming” becomes truly “E for Everyone”, and that video games can be what they’re intended to be: fun to play!",
       },
       {
-        src: "portfolio/GD/GG/GG-03.png",
+        src: "portfolio/GD/GG/GG-03.jpg",
         description:
           "All the artifacts were designed for digital spaces, allowing the campaign to reach their target audience of gamers, and to make it accessible for anyone to view and share. Inspired by modern gaming culture, they feature memes, digital stickers, and other elements that are familiar to the gaming community.",
       },
       {
-        src: "portfolio/GD/GG/GG-04.png",
+        src: "portfolio/GD/GG/GG-04.jpg",
         description:
           "The campaign itself was inspired by girlhood, introducing femininity as deserving of the same amount of belonging within gaming culture as masculinity “inherently” does.",
       },
       {
-        src: "portfolio/GD/GG/GG-05.png",
+        src: "portfolio/GD/GG/GG-05.jpg",
         description: [
           "If you're interested in learning more about what the campaign entails, please read ",
           {
@@ -76,6 +76,7 @@ const projects = [
           " to understand how the campaign is intended to be navigated!",
         ],
       },
+      
     ],
   },
 
@@ -94,39 +95,39 @@ const projects = [
     tags: ["graphic-design"],
 
     // CHANGE this filename to your thumbnail:
-    thumbnail: "portfolio/GD/AF/AF-01.png",
+    thumbnail: "portfolio/GD/AF/AF-01.jpg",
 
     images: [
       {
         // CHANGE this filename:
-        src: "portfolio/GD/AF/AF-01.png",
+        src: "portfolio/GD/AF/AF-01.jpg",
 
         // CHANGE this description:
         description:
           "Artficionado is a card game that was collaboratively designed to help its audience learn how to identify AI artwork.",
       },
       {
-        src: "portfolio/GD/AF/AF-02.png",
+        src: "portfolio/GD/AF/AF-02.jpg",
         description:
           "The premise of the game is that you play as an art collector trying to collect authentic pieces. Thus, you need to be able to identify AI-generated artwork to avoid them.",
       },
       {
-        src: "portfolio/GD/AF/AF-03.png",
+        src: "portfolio/GD/AF/AF-03.jpg",
         description:
           "Final design mockups featuring card designs and a box design concept. Each card features a historical artwork, with some cards being AI-generated, which have varying difficulty of identification.",
       },
       {
-        src: "portfolio/GD/AF/AF-04.png",
+        src: "portfolio/GD/AF/AF-04.jpg",
         description:
           "The difficulties range from easy to hard, and rounds are intended to increase in difficulty as the game progresses. All AI-generated artworks were sourced online rather than generated for the purpose of this game.",
       },
       {
-        src: "portfolio/GD/AF/AF-05.png",
+        src: "portfolio/GD/AF/AF-05.jpg",
         description:
           "Low-fidelity sketch concepts were created to playtest and refine game mechanics.",
       },
       {
-        src: "portfolio/GD/AF/AF-06.png",
+        src: "portfolio/GD/AF/AF-06.jpg",
         description:
           "Artificionado branding style guide.",
       },
@@ -138,11 +139,11 @@ const projects = [
     name: "Bumo typeface",
     tags: ["graphic-design"],
 
-    thumbnail: "portfolio/GD/bumo/poster.png",
+    thumbnail: "portfolio/GD/bumo/poster.jpg",
 
     images: [
       {
-        src: "portfolio/GD/bumo/postcard.png",
+        src: "portfolio/GD/bumo/postcard.jpg",
         description:
           "Bumo is a brushhand style typeface based off of the historic city of Gyeongju in South Korea.",
       },
@@ -157,7 +158,7 @@ const projects = [
           "The iterative process involved sketching letterforms and thumbnails while focusing on this concept of the old vs. new.",
       },
       {
-        src: "portfolio/GD/bumo/hero_V1.png",
+        src: "portfolio/GD/bumo/hero_V1.jpg",
         description:
           "The term 'bumo' translates to parents, as this typeface pays homage to my Korean heritage.",
       },
@@ -174,41 +175,41 @@ const projects = [
     name: "Mrs. Darcy's",
     tags: ["graphic-design"],
 
-    thumbnail: "portfolio/GD/MD/MD-01.png",
+    thumbnail: "portfolio/GD/MD/MD-01.jpg",
 
     images: [
       {
-        src: "portfolio/GD/MD/MD-01.png",
+        src: "portfolio/GD/MD/MD-01.jpg",
         description:
           "Mrs. Darcy's featured creating a brand identity for a Regency-themed hotel based off of Jane Austen's Pride and Prejudice.",
       },
       {
-        src: "portfolio/GD/MD/MD-02.png",
+        src: "portfolio/GD/MD/MD-02.jpg",
         description:
           "The design took inspiration from manors during this time period, both interior and exterior spaces with emphasis on opulence and sophistication.",
       },
       {
-        src: "portfolio/GD/MD/MD-03.png",
+        src: "portfolio/GD/MD/MD-03.jpg",
         description:
           "The brand identity featured an elegant color palette and a calligraphic fontface, with the addition of a custom-made pattern.",
       },
       {
-        src: "portfolio/GD/MD/MD-04.png",
+        src: "portfolio/GD/MD/MD-04.jpg",
         description:
           "These elements were used to design a tourist brochure that displays local attractions.",
       },
       {
-        src: "portfolio/GD/MD/MD-05.png",
+        src: "portfolio/GD/MD/MD-05.jpg",
         description:
           "This map was inspired by historical maps which featured decorative borders as well as illustrative elements to stand in for landmarks.",
       },
       {
-        src: "portfolio/GD/MD/MD-06.png",
+        src: "portfolio/GD/MD/MD-06.jpg",
         description:
           "Another branding element was a personalized hotel key which emphasized traditional elements by featuring a physical key design.",
       },
       {
-        src: "portfolio/GD/MD/MD-07.png",
+        src: "portfolio/GD/MD/MD-07.jpg",
         description:
           "Interior design concepts were generated using Adobe Firefly, these generations were polished afterwards using Adobe Photoshop.",
       },
@@ -229,17 +230,17 @@ const projects = [
           "A collage-inspired planner designed in Canva depicting my course schedule with encouraging notes.",
       },
       {
-        src: "portfolio/GD/personal/GDP-02.png",
+        src: "portfolio/GD/personal/GDP-02.jpg",
         description:
           "Each planner aims to capture the spirit of the semester, often inspired by the season as well.",
       },
       {
-        src: "portfolio/GD/personal/GDP-03.png",
+        src: "portfolio/GD/personal/GDP-03.jpg",
         description:
           "This spring semester began to have a shift in its design towards more physical, realistic elements.",
       },
       {
-        src: "portfolio/GD/personal/GDP-04.png",
+        src: "portfolio/GD/personal/GDP-04.jpg",
         description:
           "These planners were made to set the tone for the semester, and to help me get to class on time.",
       },
@@ -318,11 +319,11 @@ const projects = [
     name: "It's a Metaphor?",
     tags: ["illustration"],
 
-    thumbnail: "portfolio/IL/IL-01.png",
+    thumbnail: "portfolio/IL/IL-01.jpg",
 
     images: [
       {
-        src: "portfolio/IL/IL-01.png",
+        src: "portfolio/IL/IL-01.jpg",
         description:
           "These illustrations were created to explore metaphorical concepts and how they can be visually represented. This one is titled, 'Permissions' and explores the idea of freedom regarding permissions.",
       },
@@ -354,12 +355,12 @@ const projects = [
     tags: ["illustration"],
 
     // CHANGE this filename to your thumbnail:
-    thumbnail: "portfolio/IL/IL-09.png",
+    thumbnail: "portfolio/IL/IL-09.jpg",
 
     images: [
       {
         // CHANGE this filename:
-        src: "portfolio/IL/IL-09.png",
+        src: "portfolio/IL/IL-09.jpg",
 
         // CHANGE this description:
         description: [
@@ -390,12 +391,12 @@ const projects = [
     tags: ["illustration"],
 
     // CHANGE this filename to your thumbnail:
-    thumbnail: "portfolio/IL/IL-02.png",
+    thumbnail: "portfolio/IL/IL-02.jpg",
 
     images: [
       {
         // CHANGE this filename:
-        src: "portfolio/IL/IL-02.png",
+        src: "portfolio/IL/IL-02.jpg",
 
         // CHANGE this description:
         description: [
@@ -404,7 +405,7 @@ const projects = [
       },
       {
         // CHANGE this filename:
-        src: "portfolio/IL/IL-05.png",
+        src: "portfolio/IL/IL-05.jpg",
 
         // CHANGE this description:
         description: [
