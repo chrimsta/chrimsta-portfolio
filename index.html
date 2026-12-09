@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>chrimarts</title>
+<!--Link to Style Sheet-->
+<link rel="stylesheet" href="StyleSheet.css">
+
+<!-- Link to Google Fonts -->
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Jost:ital,wght@0,100..900;1,100..900&family=Mansalva&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="tape-assets" aria-hidden="true">
+        <img class="tape_1" src="tape_1.png" alt="">
+        <img class="tape_2" src="tape_2.png" alt="">
+        <img class="tape_3" src="tape_5.png" alt="">
+        <img class="tape_4" src="tape_3.png" alt="">
+    </div>
+	<nav>	
+        <div class="logo"><a href="index.html"><img src="logo_W.png"/></a></div>
+        <ul class="navigation">
+                    <li>
+                    <a href="index.html">Home</a>
+                    </li>
+                    <li class="dropdown">
+                    <a href="portfolio.html" class="dropdown-btn" id="dropdownButton">Portfolio</a>
+                    <div class="dropdown-content" id="dropdownContent">
+                        <a href="portfolio.html?filter=graphic-design">Graphic Design</a>
+                        <a href="portfolio.html?filter=illustration">Illustration</a>
+                        <a href="portfolio.html?filter=photography">Photography</a>
+                    </div> <!-- End of Dropdown Content-->
+                    </li>
+
+                    <li>
+                    <a href="abtme.html">Artist Bio</a>
+                    </li>
+		</ul>
+        <div class="C-dropdown">
+           <a href="#" class="C-dropdown-btn" id="C-dropdownButton"><img src="hamburger_2.png"/></a>
+            <div class="C-dropdown-content" id="C-dropdownContent">
+                <a href="index.html">Home</a>
+                <a href="portfolio.html?filter=graphic-design">Graphic Design</a>
+                <a href="portfolio.html?filter=illustration">Illustration</a>
+                <a href="portfolio.html?filter=photography">Photography</a>
+                <a href="abtme.html">Artist Bio</a>
+            </div>  
+        </div> 
+	</nav>
+	<header class="whiteboard">
+        <canvas class="whiteboard-canvas" aria-label="Interactive whiteboard. Draw with your mouse or touch.">
+            Your browser does not support canvas.
+        </canvas>
+		<h1>Welcome to my portfolio :)</h1>
+	</header>
+	<main>
+		<section class="intro">
+			<h2>Well, what's in it?</h2>
+			<p>It's a collection of professional and personal work featuring Graphic Design, Illustration, and Photography pieces. My goal is to enact a sense of whimsy and joy in my work, so I hope you peruse to your viewing pleasure!</p>
+		</section>
+		<section class="portfolio">
+			<div class="pf-grid">
+				<div class="pf-item GD">
+					<a href="portfolio.html?filter=graphic-design"><img src="portfolio/GD/bumo/b_poster.png"/></a>
+					<h3>Graphic Design</h3>
+				</div>
+				<div class="pf-item IL">
+					<a href="portfolio.html?filter=illustration"><img src="portfolio/IL/IL-09.jpg"/></a>
+					<h3>Illustration</h3>
+				</div>
+				<div class="pf-item PY">
+					<a href="portfolio.html?filter=photography"><img src="portfolio/PY/PYcover.jpg"/></a>
+					<h3>Photography</h3>
+				</div>
+			</div>
+            <div class="all">
+                <h5><a href="portfolio.html">View All Projects</a></h4>
+            </div>
+		</section>
+	</main>
+	<footer>
+		<div class="f-container">
+			<div class="f-item">
+				<h4>you are loved </h4>
+                <div class="Fnav">
+                    <p>
+                    <a href="index.html"><img src="logo_W.png"/></a>
+                    <div class="links">
+                    /
+                    <a href="portfolio.html?filter=graphic-design">graphic design</a> /
+                    <a href="portfolio.html?filter=illustration">illustration</a> /
+                    <a href="portfolio.html?filter=photography">photography</a> /
+                    <a href="abtme.html">about</a>
+                    </div>
+                    </p>
+                </div>
+                <div class="Fnav_V2">
+                    <div class="link">
+                        <a href="index.html"><img src="logo_W.png"/></a>
+                    </div>
+                    <div class="link">
+                        <a href="portfolio.html?filter=graphic-design">graphic design</a>
+                    </div>
+                    <div class="link">
+                        <a href="portfolio.html?filter=illustration">illustration</a>
+                    </div>
+                    <div class="link">
+                        <a href="portfolio.html?filter=photography">photography</a>
+                    </div>
+                    <div class="link">
+                        <a href="abtme.html">about</a>
+                    </div>
+                </div> <!-- End of Fnav_V2 -->
+                    
+			</div>
+			<div class="f-item contact">
+				<h5>like my work? let's get in touch!</h5>
+				<a href=tel:+12244751581>224.475.1581</a><br>
+				<a href="mailto:studentckim@gmail.com">studentckim@gmail.com</a>
+			</div>
+		</div> <!-- End of Footer Container -->
+	</footer>
+	<!-- Link to Javascript -->
+	<script src="function.js"></script>
+</body>
