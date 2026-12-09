@@ -260,7 +260,7 @@ const projects = [
           "A collection of photographs taken during my time at University of Illinois Urbana-Champaign, capturing my student experience.",
       },
       {
-        src: "portfolio/PY/PY-02.jpg",
+        src: "portfolio/PY/PY-02.png",
         description:
           "These photos were taken as part of a personal curation project, aiming to document my community and the campus environment.",
       },
