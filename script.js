@@ -430,7 +430,7 @@ const projects = [
   
   */
 
- /* Katsguy */
+ /* Katsguy
   {
     name: "KatsGuy Photoshoot",
     tags: ["photography"],
@@ -469,7 +469,7 @@ const projects = [
           "My role in this project was to coordinate group members, book the studio, and manage the overall production schedule. A huge thank you to Landon Lindsay for allowing me to be a part of this project and for his incredible artistry!",
       },
     ],
-  },
+  }, */
 ];
 
 /*
